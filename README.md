@@ -1,7 +1,7 @@
 # Lab 1: Data Visualization, Data Preprocessing & Statistical Analysis
 
 **Course:** Data Science / Machine Learning  
-**Author:** Your Name  
+**Author:** Sreesh Sattiyamourthy
 **Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Jupyter Notebook
 
 ---
